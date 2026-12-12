@@ -149,7 +149,7 @@ export default function HomePage() {
           <h3>Here When You Need Us</h3>
 
           <p>
-            We're here to make your shopping journey easier,
+            We{"'"}re here to make your shopping journey easier,
             from discovering products to placing your order.
           </p>
         </div>
