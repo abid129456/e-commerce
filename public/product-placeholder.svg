@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" role="img" aria-label="SmartShop product image placeholder">
+  <rect width="800" height="960" fill="#efeee7"/>
+  <circle cx="400" cy="430" r="145" fill="#e1e5da"/>
+  <path d="M327 449c0-45 32-81 73-81s73 36 73 81v91H327z" fill="#829079"/>
+  <text x="400" y="675" text-anchor="middle" fill="#596451" font-family="sans-serif" font-size="34" letter-spacing="8">SMARTSHOP</text>
+</svg>
