@@ -54,7 +54,7 @@ export function SiteHeader() {
   return <>
     {isHome && <div className="announcement"><span>THOUGHTFUL FINDS FOR EVERYDAY</span><span className="announcement-code"><Link href="/shop">EXPLORE THE LIVE CATALOG</Link></span></div>}
     <header className="site-header" data-open={menuOpen || undefined}>
-      <div className="header-inner">
+      <div className="container header-inner">
         <button type="button" className="mobile-menu" aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"} aria-expanded={menuOpen} aria-controls="site-navigation" onClick={() => setMenuOpen((open) => !open)}>
           {menuOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
